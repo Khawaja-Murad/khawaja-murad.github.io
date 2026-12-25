@@ -30,6 +30,7 @@ jobs:
           cp index.html _site/
           cp profile.jpg _site/
           cp photo.jpg _site/
+          cp -r CapedBoxer _site/
 
       - uses: actions/configure-pages@v5
 
